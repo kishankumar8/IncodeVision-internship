@@ -352,7 +352,7 @@ The notebook creates:
 4. Place `Churn_dataset.csv` in the same directory as `churn.ipynb`.
 5. Start Jupyter Noteb
    ```bash
-   jupyter notebook
+   jupyter not
    ```
 6. Open `churn.ipynb` and run the cells from top to bottom.
 
