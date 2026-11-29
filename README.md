@@ -234,7 +234,7 @@ The notebook calculates these metrics when run. No specific performance score is
 5. Start Jupyter:
    ```bash
    jupyter notebook
-   ```
+
 6. Open `Email_detection.ipynb` and run cells from top to bot
 
 ## ⚠️ Notes and Limitations
