@@ -362,4 +362,4 @@ The notebook creates:
 - The notebook does not currently save the trained model for reuse.
 
 ## 👤 Aut
-Add your name and GitHub profile her
+Add your name and GitHub profile
