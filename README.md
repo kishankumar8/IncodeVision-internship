@@ -244,7 +244,7 @@ The notebook calculates these metrics when run. No specific performance score is
 - The notebook evaluates the model but does not save the trained model for later use.
 
 ## 👤 Author
-Add your name and GitHub profil
+Add your name and GitHub pr
 ## 📄
 Add a license if you want others to reuse this project.
 """
