@@ -361,4 +361,4 @@ The notebook creates:
 - ROC AUC is more informative when calculated from predicted probabilities, for example `model.predict_proba(x_test)[:, 1]`, rather than hard class labels.
 - The notebook does not currently save the trained model for reu
 ## 👤 
-Add your name and GitHub pro
+Add your name and GitHub
