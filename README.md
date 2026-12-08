@@ -359,7 +359,6 @@ The notebook creates:
 - `Surname` is included as a model feature after one-hot encoding. Depending on the dataset, it may add many features and may not generalize well.
 - The notebook uses the default Random Forest settings and does not include hyperparameter tuning or cross-validation.
 - ROC AUC is more informative when calculated from predicted probabilities, for example `model.predict_proba(x_test)[:, 1]`, rather than hard class labels.
-- The notebook does not currently save the trained model for reuse.
-
+- The notebook does not currently save the trained model for reu
 ## 👤 Aut
 Add your name and GitHub profile
