@@ -347,7 +347,7 @@ The notebook creates:
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn jupyter
    ```
-4. Place `Churn_dataset.csv` in the same directory as `churn.ipynb`.
+4. Place `Churn_dataset.csv` in the same dirry as `churn.ipynb`.
 5. Start Jupyter Noteb
    ```bash
    jupyter not
