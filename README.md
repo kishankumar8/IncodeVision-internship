@@ -365,4 +365,4 @@ The notebook creates:
 Add your name and GitHub profile here.
 
 ## 📄
-Add a license i
+Add a licens
