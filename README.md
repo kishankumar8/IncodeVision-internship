@@ -225,7 +225,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 ## ▶️ How 
 1. Download or clone this repository.
-2. Install Python.
+2. Install P
 3. Install dependencies:
    
    pip install pandas numpy matplotlib seaborit-learnorflow ju
