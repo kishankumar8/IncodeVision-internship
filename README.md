@@ -229,7 +229,6 @@ The notebook calculates these metrics when run. No specific performance score is
 3. Install dependencies:
    ```b
    pip install pandas numpy matplotlib seaborn scikit-learn tensorflow ju
-   ```
 4. Put `spam_email_dataset.csv` in the project folder.
 5. Start Jupyter:
    ```bash
