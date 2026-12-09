@@ -230,8 +230,7 @@ The notebook calculates these metrics when run. No specific performance score is
    
    pip install pandas numpy matplotlib seaborit-learnorflow ju
 4. Put `spam_email_dataset.csv` in the project folder.
-5. Start Jupyter:
-   `
+5. Start Ju
    jupyter notebook
 
 6. Open `Email_detection.ipynb` and run cells from top to bot
