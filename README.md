@@ -344,7 +344,7 @@ The notebook creates:
    pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 4. Place `Churn_dataset.csv` in the same dirry as `churn.ipynb`.
 5. Start Jupyter N
-   ```bash
+   
    jupyter not
    ```
 6. Open `churn.ipynb` and run the cells from top to bottom.
