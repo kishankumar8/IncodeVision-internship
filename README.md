@@ -244,7 +244,6 @@ The notebook calculates these metrics when run. No specific performance score is
 
 ## 👤 A
 Add your name and GitHub pr
-## 📄
 Add a license if you want others to reuse this project.
 """
 path="/mnt/data/README_email_spam_detection.md"
