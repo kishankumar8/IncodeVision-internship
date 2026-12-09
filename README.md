@@ -227,7 +227,7 @@ The notebook calculates these metrics when run. No specific performance score is
 1. Download or clone this repository.
 2. Install Python.
 3. Install dependencies:
-   ```b
+   
    pip install pandas numpy matplotlib seaborit-learnorflow ju
 4. Put `spam_email_dataset.csv` in the project folder.
 5. Start Jupyter:
