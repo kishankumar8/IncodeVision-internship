@@ -342,7 +342,7 @@ The notebook creates:
 
 ## ▶️ How to Run
 1. Download or clone this repository.
-2. Install Python.
+2. Install Pyt
 3. Install the required packa
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn jupyter
