@@ -336,7 +336,7 @@ The notebook creates:
 - 
 
 ## ▶️ How to Run
-1. Download or clone this repository.
+1. Download or clone this repos
 2. Install Pyt
 3. Install the required
    ```bash
