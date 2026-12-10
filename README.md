@@ -349,7 +349,7 @@ The notebook creates:
 6. Open `churn.ipynb` and run the cells from top to botto
 ## ⚠️ Notes 
 - The notebook checks for missing values and duplicate rows but does not remove or impute them.
-- `Surname` is included as a model feature after one-hot encoding. Depending on the dataset, it may add many features and may not generalize 
+- `Surname` is included as a model feature after one-hot encoding. Depending on the dataset, it may add many features and may not ge
 - The notebook uses the default Random Forest settings and does not include hyperparameter tuning or cross-validation.
 - ROC AUC is more informative when calculated from predicted probabilities, for example `model.predict_proba(x_test)[:, 1]`, rather than hard class la
 - The notebook does not currently save the trained model for reu
