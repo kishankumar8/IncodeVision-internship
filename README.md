@@ -340,7 +340,7 @@ The notebook creates:
 2. Install Pyt
 3. Install the required packa
    ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+   pip install pandas numpy matplotlib seaborn scikit-learn 
 4. Place `Churn_dataset.csv` in the same dirry as `churn.ipynb`.
 5. Start Jupyter N
    
