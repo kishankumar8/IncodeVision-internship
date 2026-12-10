@@ -344,7 +344,6 @@ The notebook creates:
 4. Place `Churn_dataset.csv` in the same dirry as `churn.ip
 5. Start
    
-   jupyter not
    ```
 6. Open `churn.ipynb` and run the cells 
 ## ⚠️ Notes 
