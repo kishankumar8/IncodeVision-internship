@@ -346,7 +346,7 @@ The notebook creates:
    
    jupyter not
    ```
-6. Open `churn.ipynb` and run the cells from top to botto
+6. Open `churn.ipynb` and run the cells 
 ## ⚠️ Notes 
 - The notebook checks for missing values and duplicate rows but remove or impute them.
 - `Surname` is included as a model feature after one-hot encoding. Depending on the dataset, it may add many features and may not ge
