@@ -234,7 +234,7 @@ The notebook calculates these metrics when run. No specific performance score is
    jupyter no
 6. Open `Email_detection.ipynb` and run cells from top
 ## ⚠️ Notes and Limitations
-- The notebook uses `pd.get_dummies()` on `email_text` and other high-cardinality fields. This can create a very large feature matrix and does not capture text similarity in the same way as a TF-IDF representation. `TfidfVectorizer` is imported but is not used in the current notebook.
+- The notebook uses `pd.get_dummies()` on `email_text` and other high-cardinality fields. This can create a very large feature matrix and does not capture text similarity in the same wa TF-IDF representation. `TfidfVectorizer` is imported but is not used in the current notebook.
 - `StandardScaler` may be inefficient for a very wide sparse feature matrix; a sparse-friendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for example, 0 and 1) before interpreting precision and recall as spam-specific.
 - The notebook evaluates the model but does not save the trained model for later use.
