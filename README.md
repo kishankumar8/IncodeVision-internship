@@ -352,5 +352,5 @@ The notebook creates:
 - The notebook uses the default Random Forest settingsd does noara tuning or cross-validation.
 - ROC AUC is more informative when calculated from predict `model.predict_proba(x_test)[:, 1]`, rather than hard class la
 - The notebook does not currently save the trained model for reu
-## 👤 
+#
 Add your name and Gi
