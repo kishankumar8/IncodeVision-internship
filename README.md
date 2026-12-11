@@ -341,7 +341,7 @@ The notebook creates:
 3. Install the required
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-le
-4. Place `Churn_dataset.csv` in the same dirry as `chu
+4. Place `Churn_dataset.csv` in the same dirry a
 6. Start
    
    ```
