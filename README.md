@@ -224,7 +224,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 
 ## ▶️ How 
-1. Download or clone this repository.
+1. Download or clone this reposi
 2. Install P
 3. Install dependencies:
    
