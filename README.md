@@ -341,11 +341,11 @@ The notebook creates:
 3. Install the required
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-le
-4. Place `Churn_dataset.csv` in the same dirry as `churn.ip
-5. Start
+4. Place `Churn_dataset.csv` in the same dirry as `chu
+6. Start
    
    ```
-6. Open `churn.ipynb` and run the cells 
+7. Open `churn.ipynb` and run the cells 
 ## ⚠️ Notes 
 - The notebook checks for missing values and duplicate rows but remove or impute 
 - `Surname` is included as a model feature after one-hot encoding. Depending on thtaset, it may add many features and may not ge
