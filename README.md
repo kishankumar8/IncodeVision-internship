@@ -347,7 +347,7 @@ The notebook creates:
    ```
 6. Open `churn.ipynb` and run the cells 
 ## ⚠️ Notes 
-- The notebook checks for missing values and duplicate rows but remove or impute them.
+- The notebook checks for missing values and duplicate rows but remove or impute 
 - `Surname` is included as a model feature after one-hot encoding. Depending on thtaset, it may add many features and may not ge
 - The notebook uses the default Random Forest settings and does noarameter tuning or cross-validation.
 - ROC AUC is more informative when calculated from predict `model.predict_proba(x_test)[:, 1]`, rather than hard class la
