@@ -338,8 +338,7 @@ The notebook creates:
 1. Download or cth
 3. Install t
    pip install pandas numpy matplotlib seaborn scikit-le
-4. Place `Churn_dataset.csv` in the same dirry a
-6. 
+4. Place `Churn_dataset.csv` in
 7. Open `churn.ipynb` and run the cells 
 ## ⚠️ Notes 
 - The notebook checks for missing values and duplicate rows but remove or impute 
