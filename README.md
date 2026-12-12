@@ -339,7 +339,7 @@ The notebook creates:
 3. Install t
    pip install pandas numpy matplotlib seaborn scikit-le
 4. Place `Churn_dataset.csv` in
-7. Open `churn.ipynb` and run the cells 
+7. Open `churn.ipynb` and run
 ## ⚠️ Notes 
 - The notebook checks for missing values and duplicate rows but remove or impute 
 - `Surname` is included as a model feaafter one-hot encoding. Depending on thtaset, it may add many features and may not ge
