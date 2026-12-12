@@ -337,7 +337,7 @@ The notebook creates:
 
 ## ▶️ How to Run
 1. Download or clone this repos
-2. Install Pyt
+2. Insta
 3. Install the required
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-le
