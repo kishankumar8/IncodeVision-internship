@@ -335,7 +335,7 @@ The notebook creates:
 - 
 
 ## ▶️ How to Run
-1. Download or clone th
+1. Download or cth
 3. Install the require
    pip install pandas numpy matplotlib seaborn scikit-le
 4. Place `Churn_dataset.csv` in the same dirry a
