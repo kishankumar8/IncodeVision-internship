@@ -228,8 +228,7 @@ The notebook calculates these metrics when run. No specific performance score is
 2. Install P
 3. Install dep
    pip install pandas numpy matplotlib seaborit-
-4. Put `spam_email_dataset.csv` in the project folder.
-   
+4. Put `spam_email_dataset.csv` in the project f
    jupyter no
 6. Open `Email_detection.ipynb` and run 
 ## ⚠️ Notes and Limitations
