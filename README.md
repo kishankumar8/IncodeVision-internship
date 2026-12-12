@@ -335,7 +335,7 @@ The notebook creates:
 - 
 
 ## ▶️ How to Run
-1. Download or clone this repos
+1. Download or clone th
 3. Install the required
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-le
