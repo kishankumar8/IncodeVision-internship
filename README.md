@@ -226,7 +226,7 @@ The notebook calculates these metrics when run. No specific performance score is
 ## ▶️ How 
 1. Download or clone this reposi
 2. Install P
-3. Install dep
+3. In
    pip install panda
 4. Put `spam_email_dataset.csv` in the proje
 6. Open `Email_detection.ipynb` and run 
