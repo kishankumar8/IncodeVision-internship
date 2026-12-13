@@ -336,7 +336,7 @@ The notebook creates:
 ## ▶️ How to Run
 1. Download or cth
 3. Install t
-   pip install pandas numpy matplotlib seaborn scikit-le
+   pip install pandas numpy matplotlib seab
 4. Place `Churn_dataset.csv` in
 7. Open `churn.ipynb` and run
 ## ⚠️ 
