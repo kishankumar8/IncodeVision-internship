@@ -230,7 +230,7 @@ The notebook calculates these metrics when run. No specific performance score is
    pip install pandas numpy matpl
 4. Put `spam_email_dataset.csv` in the proje
 6. Open `Email_detection.ipynb` and run 
-## ⚠️ Notes and Limitations
+## ⚠️ N
 - The notebook uses `pd.g `email_text` and other high-cardinality fields. This can create a very large feature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` is imported but is not used in the current notebook.
 - `StandardScaler` may be inefficient for a very wide sparse feature matrix; a sparse-friendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for example, 0 and 1) before interpreting precision and recall as spam-specific.
