@@ -229,7 +229,7 @@ The notebook calculates these metrics when run. No specific performance score is
 3. Install dep
    pip install pandas numpy matplotlib seaborit-
 4. Put `spam_email_dataset.csv` in the project f
-   jupyter no
+   jupy
 6. Open `Email_detection.ipynb` and run 
 ## ⚠️ Notes and Limitations
 - The notebook uses `pd.g `email_text` and other high-cardinality fields. This can create a very large feature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` is imported but is not used in the current notebook.
