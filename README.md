@@ -235,8 +235,7 @@ The notebook calculates these metrics when run. No specific performance score is
 - The notebook uses `pd.g `email_text` and other high-cardinality fields. This can create a very large feature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` is imported but is not used in the current notebook.
 - `StandardScaler` may be inefficient for a very wide sparse feature matrix; a sparse-friendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for example, 0 and 1) before interpreting precision and recall as spam-specific.
-- The notebook evaluates the model but does not save the trained model for later use.
-
+- The notebook evaluates the model but does not save the trained model for
 ## 👤 A
 Add your name and GitHub pr
 Add a license if you want others to reuse this project.
