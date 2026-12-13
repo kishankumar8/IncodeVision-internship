@@ -334,7 +334,7 @@ The notebook creates:
 1. Dow
    pip install pandas numpy matplotlib seab
 4. Place `Churn_dataset.csv` in
-7. Open `churn.ipy
+7. 
 ## ⚠️ 
 - The notebook checks for missing values and duplicate rows but remove or impute 
 - `Surname` is included as a model feaafter one-hot encoding. Depending on thtaset, it may add many features and may not ge
