@@ -236,7 +236,7 @@ The notebook calculates these metrics when run. No specific performance score is
 - Confirm how the dataset encodes `label` (for example, 0 and 1) before interpreting precision and recall as spam-specific.
 - The notebook evaluates the model but does not save the trained model for
 ## 👤 A
-Add your name and GitHub pr
+Add your nb pr
 Add a license if you want others to reuse this project.
 """
 path="/mnt/data/README_email_spam_detection.md"
