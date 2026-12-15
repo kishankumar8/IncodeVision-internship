@@ -333,7 +333,7 @@ The notebook creates:
 ## ▶️ How to Run
 1. Dow
    pip install pandas numpy matplotlib seab
-4. Place `Churn_dataset.csv` in
+4. Place `Churn_dataset.csv
 7. 
 ## ⚠️ 
 - The notebook checks for missing values and duplicate rows but remove or impute 
