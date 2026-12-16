@@ -332,7 +332,7 @@ The notebook creates:
 
 ## ▶️ How to Run
 1. Dow
-   pip install pandas numpy matplotlib seab
+   pip install pandas matplotlib seab
 4. Place `Churn_dataset.csv
 7. 
 - The notebook checks for missing values ae rows but remove pute 
