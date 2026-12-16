@@ -231,7 +231,7 @@ The notebook calculates these metrics when run. No specific performance score is
 4. Put `spam_email_dataset.ce
 6. Open `Email_det
 - The notebook uses `pd.g `email_text high-cality fiely large feature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` iported but is notnt notebook.
-- `StandardScaler` may be inefficient fide sparse featu a sparse-friendly text preprocessing pipeline may be more suitable.
+- `StandardScaler` may be inefficient fide sparse featu a sparsendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for examplnd 1) before interpreting precision and recall as spam-specific.
 - The notebook evaluates the model but does not save the trained model for
 ## 👤 A
