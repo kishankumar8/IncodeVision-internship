@@ -239,8 +239,7 @@ Add your nb pr
 Add a license if you want others to reuse this project.
 """
 path="/mnt/data/README_email_spam_detecmd"
-with o
-
+w
 
 
 # Task 4 (Churn_Prediction )  .
