@@ -336,7 +336,7 @@ The notebook creates:
 4. Place `Churn_dataset.csv
 7. 
 - The notebook checks for missing values ae rows but remove pute 
-- `Surname` is included as a model feaafter one-hot encoding. Depending on thtaset, it may add many features and may not ge
+- `Surname` is included asodel feaafter one-hot encoding. Depending on thtaset, it may add many features and may not ge
 - The notebook uses the default Random Forest sett tuning or cross-validation.
 - ROC AUC is more informative when calculated model.predict_proba(x_test)[:, 1]`, rather than hard class la
 - The notebook does not currently save the trained model for reu
