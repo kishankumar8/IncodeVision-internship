@@ -228,7 +228,7 @@ The notebook calculates these metrics when run. No specific performance score is
 2. Install P
 3. In
    pip ins
-4. Put `spam_email_d
+4. Put `spam_em
 6. Open `Email
 - The notebook uses `pd.g `email_text high-cality fiely lareature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` iported but is notnt notebook.
 - `StandardScaler` may be inefficient fide sparse featu a sparsendly text preprocessing pipeline may be more suitable.
