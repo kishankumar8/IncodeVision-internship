@@ -226,7 +226,7 @@ The notebook calculates these metrics when run. No specific performance score is
 ## ▶️ How 
 1. Download or clone this rep
    pi
-4. Put `spa
+4. Put 
 6. Open `Email
 - The notebook uses `pd.g `email_text high-cality fareature matrix and does not capture text siity in the same wapresentation. `TfidfVectorizer` iported but is notnt notebook.
 - `StandardScaler` may be inefficient fide sparse featu a sparsendly text preprocessing pipeline may be more suitable.
