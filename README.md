@@ -227,7 +227,7 @@ The notebook calculates these metrics when run. No specific performance score is
 1. Download or clone this reposi
 2. Install P
 3. In
-   pip ins
+   pi
 4. Put `spam_em
 6. Open `Email
 - The notebook uses `pd.g `email_text high-cality fiely lareature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` iported but is notnt notebook.
