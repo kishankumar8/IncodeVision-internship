@@ -324,7 +324,7 @@ The notebook creates:
 
 - 
 
-## ▶️ How to Run
+## ▶️ How to
 1. Dow
    pip install pandas matplotlib seab
 4. Place `Churn_dataset.
