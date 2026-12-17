@@ -238,9 +238,7 @@ The notebook calculates these metrics when run. No specific performance score is
 Add your nb pr
 Add a license if you want others to reuse this project.
 """
-path="/mnt/data/README_email_spam_detecmd"
-w
-
+path="/mnt/data/README_email_spam_detecmd
 
 # Task 4 (Churn_Prediction )  .
 
