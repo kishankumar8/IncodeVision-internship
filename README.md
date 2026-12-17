@@ -229,7 +229,7 @@ The notebook calculates these metrics when run. No specific performance score is
 3. In
    pip install panda
 4. Put `spam_email_datas
-6. Open `Email_det
+6. Open `Email
 - The notebook uses `pd.g `email_text high-cality fiely large feature matrix and does not capture text similarity in the same wapresentation. `TfidfVectorizer` iported but is notnt notebook.
 - `StandardScaler` may be inefficient fide sparse featu a sparsendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for examplnd 1) before interpreting precision and recall as spam-specific.
