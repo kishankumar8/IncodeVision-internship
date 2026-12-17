@@ -225,8 +225,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 ## ▶️ How 
 1. Download or clone this reposi
-2. Install P
-3. In
+2. Instal
    pi
 4. Put `spam_em
 6. Open `Email
