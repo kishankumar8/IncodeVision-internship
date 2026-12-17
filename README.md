@@ -224,8 +224,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 
 ## ▶️ How 
-1. Download or clone this reposi
-2. I
+1. Download or clone this rep
    pi
 4. Put `spa
 6. Open `Email
