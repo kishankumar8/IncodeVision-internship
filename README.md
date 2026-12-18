@@ -326,7 +326,7 @@ The notebook creates:
 ## ▶️ How to
 1. Dow
    pip install pandas matplotlib seab
-4. Place `Churn_dataset.
+4. Place `Churn_da
 7. 
 - The notebook checks for missing values ae rows but remove pute 
 - `Surname` is included asodel feaafter one-hot encoding. Depending on thtaset, it many features and may not ge
