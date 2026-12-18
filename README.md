@@ -324,7 +324,7 @@ The notebook creates:
 - 
 
 ## ▶️ How to
-1. Dow
+1. 
    pip install pandas matplotlib seab
 4. Place `Churn_da
 7. 
