@@ -328,7 +328,7 @@ The notebook creates:
    pip install pandas matplotlib seab
 4. Place `Churn_da
 7. 
-- The notebook checks for missing values ae rows but remove 
+- The notebook checks for missing values ae rows but e 
 - `Surname` is included asodel feaafter one-hot encoding. Depending on thtaset, it many features and may not ge
 - The notebook uses the default Random Forest tuning or croidation.
 - ROC AUC is more informative when calculated model.predict_px_test)[:, 1]`, rather than hard class la
