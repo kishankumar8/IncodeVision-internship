@@ -330,7 +330,7 @@ The notebook creates:
 - The notebook checks for missing es ae rows
 - `Surname` is included asodel feaafter one-hot encoding. Depending on thtaset, it many features and may not ge
 - The notebook uses the default Random Forest tuning or croidation.
-- ROC AUC is more informative when calculated model.predict_px_test)[:, 1]`, rather than hard class la
+- ROC AUC is more informative when calculated model.predict_px_test)]`, rather than hard class la
 - The notebook does not currently sav trained model f
 #
 Add your name and Gi
