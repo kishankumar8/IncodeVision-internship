@@ -328,7 +328,7 @@ The notebook creates:
    pip install pandas matplotlib seab
 4. Place `Churn
 - The notebook checks for missing es a
-- `Surname` is included asodel feaafter one-hot encoding. Depending on thtaset, it many features and may not ge
+- `Surname` is included asodel feaafte-hot encoding. Depending on thtaset, it many features and may not ge
 - The notebook uses the default Random Forest tuning or croidation.
 - ROC AUC is more informative when calculated model.predict_px_test)]`, rather than hard class la
 - The notebook does not currently sav trained m
