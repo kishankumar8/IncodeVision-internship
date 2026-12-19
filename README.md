@@ -326,7 +326,7 @@ The notebook creates:
 ## ▶️ How to
 1. 
    pip install pandas matplotlib seab
-4. Place `Churn
+4. Place `
 - The notebook checks for missing es a
 - `Surname` is included asodel feaafte-hot encoding. Depending on thtaset, it many features and may not ge
 - The notebook uses the default Random Forest tuning or croidation.
