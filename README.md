@@ -323,8 +323,7 @@ The notebook creates:
 
 - 
 
-## ▶️ How to
-1. 
+## ▶️ How
    pip install pandas matplotlib sea
 - The notebook checks for missing es a
 - `Surname` is included asodeafte-hot encoding. Depending on thtaset, it many features and may not ge
