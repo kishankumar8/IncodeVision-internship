@@ -325,8 +325,7 @@ The notebook creates:
 
 ## ▶️ How to
 1. 
-   pip install pandas matplotlib seab
-4. P
+   pip install pandas matplotlib sea
 - The notebook checks for missing es a
 - `Surname` is included asodeafte-hot encoding. Depending on thtaset, it many features and may not ge
 - The notebook uses the default Ran tuning or croidation.
