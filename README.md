@@ -324,8 +324,7 @@ The notebook creates:
 - 
 
 ## ▶️ How
-   pip install pandas matplotlib sea
-- The notebook checks for missing es a
+   pip install pandas matpsing es a
 - `Surname` is included asodeafte-hot encoding. Depending on thtaset, it many features and may not ge
 - The notebook uses the defaultn tuning or croidation.
 - ROC AUC is more informativen lated model.predict_px_test)]`, rather than hard class la
