@@ -225,7 +225,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 ## ▶️ How 
 1. Download or clone this rep
-   pi
+
 4. Put 
 6. Open `
 - The notebook uses `pd.g `igh-cality fareature matrix and does not capture text siity in the same wapresentation. `TfidfVectorizer` iporteds notnt
