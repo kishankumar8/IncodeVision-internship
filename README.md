@@ -324,7 +324,7 @@ The notebook creates:
 - 
 
 ## ▶️ How
-   pip install pandas matpsing e
+   pip install pandas matpsin
 - `Surname` is included asodeafte-hot encoding. Depending on
 - set, it many features and may not ge
 - The notebook uses the defaultn tuning or croidation.
