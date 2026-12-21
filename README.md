@@ -231,7 +231,7 @@ The notebook calculates these metrics when run. No specific performance score is
 - The notebook uses `pd.g `igh-cality fareature matrix and does not capture text siity in the same wapresentation. `TfidfVectorizer` iporteds notnt
 - `StandardScaler` may be inefficient fiarse fe sparsendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for examplnd 1) before interpreting precision and recall as spam-specific.
-- The notebook evaluates the model but does not save the trained mod
+- The notebook evaluates the model but does not save the trained
 Add your nb pr
 Add a license if you want others to reuse this project
 path="/mnt/data/README_email_spam_
