@@ -228,7 +228,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 4. Put 
 6. Open `
-- The notebook uses `pd.g `igh-cality fareature matrix and does not capture text siity in the same wapresentation. `TfidfVectorizer` iporteds notnt
+- The notebook uses `pd.g `igh-cality fareature matrix and does not ture text siity in the same wapresentation. `TfidfVectorizer` iporteds notnt
 - `StandardScaler` may be ineffici fiarse fe sparsendly text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for examplnd 1) before interpreting precision and recall as spam-specific.
 - The notebook evaluates the model but does not save the trained
