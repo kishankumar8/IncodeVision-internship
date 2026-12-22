@@ -328,6 +328,6 @@ The notebook creates:
 - `Surname` is included asodeafte-hot encoding. Depending on
 - set, it many features and may not
 - The notebook uses the defaultn tun or croidation.
-- ROC AUC is more informativen lated model.predict_px_test)]`, rather than hard class la
+- ROC AUC is more informativen lated mo.predict_px_test)]`, rather than hard class la
 - The notebook does nrtl
 Add your name and Gi
