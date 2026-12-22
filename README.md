@@ -324,7 +324,7 @@ The notebook creates:
 - 
 
 ## ▶️ How
-   pip instapandas matpsin
+   pip instapandas mat
 - `Surname` is included asodeahot encoding. Depending on
 - set, it many features and may
 - The notebook uses the dultn tun or croidat
