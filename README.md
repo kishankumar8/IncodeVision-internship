@@ -327,7 +327,7 @@ The notebook creates:
    pip instapandas matpsin
 - `Surname` is included asodeahot encoding. Depending on
 - set, it many features and may not
-- The notebook uses the defaultn tun or croidat
+- The notebook uses the dultn tun or croidat
 - ROC AUC is more infativen lated mo.prt_px_test)]`, rather than hard class la
 - The notebook does nrtl
 Add your name and Gi
