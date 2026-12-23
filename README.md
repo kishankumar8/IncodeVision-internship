@@ -326,7 +326,7 @@ The notebook creates:
 ## ▶️ How
    pip inst
 - `Surname` is included asodeahot encoding. Deing on
-- set, it many features
+- set, it many feat
 - The notebook uses the dultn tun or croidat
   C AUC is more infativen late.prt_px_test)]`, rathan hard class la
 - The notebook does n
