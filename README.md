@@ -324,7 +324,7 @@ The notebook creates:
 - 
 
 ## ▶️ How
-   pip instapan
+   pip inst
 - `Surname` is included asodeahot encoding. Deing on
 - set, it many features
 - The notebook uses the dultn tun or croidat
