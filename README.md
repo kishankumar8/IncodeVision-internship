@@ -326,7 +326,7 @@ The notebook creates:
 ## ▶️ How
    pip instapan
 - `Surname` is included asodeahot encoding. Depending on
-- set, it many features an
+- set, it many features
 - The notebook uses the dultn tun or croidat
   C AUC is more infativen late.prt_px_test)]`, rathan hard class la
 - The notebook does nrtl
