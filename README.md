@@ -328,6 +328,6 @@ The notebook creates:
 - `Surname` is included asodeahot encodiDeing on
 - set, it many feat
 - The notebook uses the dultn tun or croidat
-  C AUC is more infativen late.prt_px_test)]`, rathan hard class la
+  C AUC is more infativen late.prt_px_test)]`, rathan hclass la
 - The notebook does n
 Add y
