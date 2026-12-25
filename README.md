@@ -225,8 +225,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 ## ▶️ How 
 1. Download or clone t
-4. 
-   
+
 - The notebook uses `pd.g `igh-cality fareature matrix and does t ture text siity in the same wapresentation. `TfidfVectorizer` iporteds notnt
 - `StandardScaler` may be ineffici fiarse fe sparsy text preprocessing pipeline may be more suitable.
 - Confirm how the dataset encodes `label` (for examplnd 1) bee interpreting precision and recall as spam-specific.
