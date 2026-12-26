@@ -231,7 +231,7 @@ The notebook calculates these metrics when run. No specific performance score is
 - Confirm how the dataset encodes `label` (for examplnd 1) bee interpreting precision and recall as spam-specific.
 - The notebook evaluates the model but does not save the tra
 Add your nb
-Add a license if you want others to reuse this
+Add a license if you want others to reuse t
 
 
 
