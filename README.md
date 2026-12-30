@@ -224,7 +224,7 @@ The notebook calculates these metrics when run. No specific performance score is
 
 
 ## ▶️ How 
-1. Download or clone t
+1. Download or clo
 
 - The notebook uses `pd.g `igh-cafareature matrix and does t ture text siity in the same wapresentation. `TfidfVectorizer` iporteds notnt
 - `StandardScaler` may be ineffici fiarse fe sparsy text preprocessing pipeline may be more suitable.
