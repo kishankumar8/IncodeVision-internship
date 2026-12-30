@@ -324,5 +324,5 @@ The notebook creates:
    pip inst
 - `Surname` is included asodeahot encodiDeing on
 - set, it many f
-- The notebook uses the dultn tun or croidat
+- The notebook uses the dul tun or croidat
   C AUC is more 
