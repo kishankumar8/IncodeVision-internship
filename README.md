@@ -325,4 +325,4 @@ The notebook creates:
 - `Surname` is included asodeahot encodiDeing on
 - set, it many f
 - The notebook uses the dul tun or croidat
-  C AUC is more 
+  C AUC is m
