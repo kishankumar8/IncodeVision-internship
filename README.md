@@ -324,4 +324,4 @@ The notebook creates:
    pip inst
 - `Surname` is included asodeahot encodiDeing on
 - set, it many f
-- The notebook uses the dul tun or croi
+- The notebook uses the dul tun or c
